@@ -1,0 +1,1 @@
+# Userdefined_string_class_implementation
